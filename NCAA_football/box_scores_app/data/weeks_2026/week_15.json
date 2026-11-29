@@ -3,7 +3,7 @@
     "year": 2026,
     "week": 15,
     "season_type": "regular",
-    "fetched_at": "2026-11-28T19:46:41+00:00",
+    "fetched_at": "2026-11-29T20:12:11+00:00",
     "source_url": "https://api.collegefootballdata.com/games?year=2026&week=15&seasonType=regular"
   },
   "data": [
@@ -27,7 +27,7 @@
       "homePoints": null,
       "homeLineScores": null,
       "homePostgameWinProbability": null,
-      "homePregameElo": 1489,
+      "homePregameElo": 1497,
       "homePostgameElo": null,
       "awayId": 2426,
       "awayTeam": "Navy",
@@ -36,7 +36,7 @@
       "awayPoints": null,
       "awayLineScores": null,
       "awayPostgameWinProbability": null,
-      "awayPregameElo": 1505,
+      "awayPregameElo": 1485,
       "awayPostgameElo": null,
       "excitementIndex": null,
       "highlights": "",
