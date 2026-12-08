@@ -3,7 +3,7 @@ name: NFL Box Score Scraper
 on:
   schedule:
     - cron: '0 14 * 9-12 2'   # Sep-Dec: every Tuesday 9am Central
-    - cron: '0 14 1-15 1 2'   # Jan 1-15: every Tuesday (playoffs)
+    - cron: '0 14 * 1-2 2'    # Jan-Feb: every Tuesday (playoffs through Super Bowl)
   workflow_dispatch:
     inputs:
       start_week:
@@ -46,6 +46,10 @@ jobs:
           INCLUDE_PLAYOFFS: ${{ github.event.inputs.include_playoffs || 'true' }}
         run: |
           python NFL/box_scores/box_score_scraper.py
+
+      - name: Rebuild master CSV (all seasons)
+        run: |
+          python NFL/box_scores/compile_box_scores.py
 
       - name: Commit and push changes
         env:
