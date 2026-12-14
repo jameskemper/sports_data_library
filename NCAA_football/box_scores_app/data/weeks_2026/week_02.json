@@ -3,7 +3,7 @@
     "year": 2026,
     "week": 2,
     "season_type": "regular",
-    "fetched_at": "2026-12-13T04:07:43+00:00",
+    "fetched_at": "2026-12-14T03:33:11+00:00",
     "source_url": "https://api.collegefootballdata.com/games?year=2026&week=2&seasonType=regular"
   },
   "data": [
@@ -8134,8 +8134,8 @@
         0
       ],
       "homePostgameWinProbability": 0.9896548390388489,
-      "homePregameElo": 2021,
-      "homePostgameElo": 2070,
+      "homePregameElo": 2015,
+      "homePostgameElo": 2065,
       "awayId": 242,
       "awayTeam": "Rice",
       "awayClassification": "fbs",
@@ -8149,7 +8149,7 @@
       ],
       "awayPostgameWinProbability": 0.010345160961151123,
       "awayPregameElo": 1196,
-      "awayPostgameElo": 1147,
+      "awayPostgameElo": 1146,
       "excitementIndex": 1.9717400884243172,
       "highlights": "",
       "notes": null,
@@ -13018,8 +13018,8 @@
         0
       ],
       "homePostgameWinProbability": 0.9917724132537842,
-      "homePregameElo": 1613,
-      "homePostgameElo": 1678,
+      "homePregameElo": 1611,
+      "homePostgameElo": 1676,
       "awayId": 2572,
       "awayTeam": "Southern Miss",
       "awayClassification": "fbs",
@@ -13064,8 +13064,8 @@
         14
       ],
       "homePostgameWinProbability": 0.9847775101661682,
-      "homePregameElo": 1837,
-      "homePostgameElo": 1851,
+      "homePregameElo": 1835,
+      "homePostgameElo": 1849,
       "awayId": 2429,
       "awayTeam": "Charlotte",
       "awayClassification": "fbs",
