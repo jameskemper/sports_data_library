@@ -210,220 +210,6 @@
       ]
     },
     {
-      "poll": "Coaches Poll",
-      "isFinal": null,
-      "ranks": [
-        {
-          "rank": 1,
-          "teamId": 194,
-          "school": "Ohio State",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 50,
-          "points": 1801
-        },
-        {
-          "rank": 2,
-          "teamId": 61,
-          "school": "Georgia",
-          "conference": "SEC",
-          "firstPlaceVotes": 7,
-          "points": 1672
-        },
-        {
-          "rank": 3,
-          "teamId": 251,
-          "school": "Texas",
-          "conference": "SEC",
-          "firstPlaceVotes": 1,
-          "points": 1600
-        },
-        {
-          "rank": 4,
-          "teamId": 87,
-          "school": "Notre Dame",
-          "conference": "FBS Independents",
-          "firstPlaceVotes": 4,
-          "points": 1558
-        },
-        {
-          "rank": 5,
-          "teamId": 84,
-          "school": "Indiana",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 11,
-          "points": 1537
-        },
-        {
-          "rank": 6,
-          "teamId": 2483,
-          "school": "Oregon",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 1,
-          "points": 1524
-        },
-        {
-          "rank": 7,
-          "teamId": 2390,
-          "school": "Miami",
-          "conference": "ACC",
-          "firstPlaceVotes": 0,
-          "points": 1477
-        },
-        {
-          "rank": 8,
-          "teamId": 99,
-          "school": "LSU",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 1279
-        },
-        {
-          "rank": 9,
-          "teamId": 245,
-          "school": "Texas A&M",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 1204
-        },
-        {
-          "rank": 10,
-          "teamId": 201,
-          "school": "Oklahoma",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 1184
-        },
-        {
-          "rank": 11,
-          "teamId": 145,
-          "school": "Ole Miss",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 1141
-        },
-        {
-          "rank": 12,
-          "teamId": 333,
-          "school": "Alabama",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 1059
-        },
-        {
-          "rank": 13,
-          "teamId": 2641,
-          "school": "Texas Tech",
-          "conference": "Big 12",
-          "firstPlaceVotes": 0,
-          "points": 955
-        },
-        {
-          "rank": 14,
-          "teamId": 30,
-          "school": "USC",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 0,
-          "points": 919
-        },
-        {
-          "rank": 15,
-          "teamId": 252,
-          "school": "BYU",
-          "conference": "Big 12",
-          "firstPlaceVotes": 0,
-          "points": 838
-        },
-        {
-          "rank": 16,
-          "teamId": 213,
-          "school": "Penn State",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 0,
-          "points": 612
-        },
-        {
-          "rank": 17,
-          "teamId": 2567,
-          "school": "SMU",
-          "conference": "ACC",
-          "firstPlaceVotes": 0,
-          "points": 517
-        },
-        {
-          "rank": 18,
-          "teamId": 2633,
-          "school": "Tennessee",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 513
-        },
-        {
-          "rank": 19,
-          "teamId": 264,
-          "school": "Washington",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 0,
-          "points": 432
-        },
-        {
-          "rank": 20,
-          "teamId": 254,
-          "school": "Utah",
-          "conference": "Big 12",
-          "firstPlaceVotes": 0,
-          "points": 415
-        },
-        {
-          "rank": 21,
-          "teamId": 2294,
-          "school": "Iowa",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 0,
-          "points": 411
-        },
-        {
-          "rank": 22,
-          "teamId": 248,
-          "school": "Houston",
-          "conference": "Big 12",
-          "firstPlaceVotes": 0,
-          "points": 236
-        },
-        {
-          "rank": 23,
-          "teamId": 142,
-          "school": "Missouri",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 231
-        },
-        {
-          "rank": 24,
-          "teamId": 130,
-          "school": "Michigan",
-          "conference": "Big Ten",
-          "firstPlaceVotes": 0,
-          "points": 164
-        },
-        {
-          "rank": 25,
-          "teamId": 57,
-          "school": "Florida",
-          "conference": "SEC",
-          "firstPlaceVotes": 0,
-          "points": 157
-        },
-        {
-          "rank": 25,
-          "teamId": 258,
-          "school": "Virginia",
-          "conference": "ACC",
-          "firstPlaceVotes": 0,
-          "points": 157
-        }
-      ]
-    },
-    {
       "poll": "AP Top 25",
       "isFinal": null,
       "ranks": [
@@ -832,6 +618,220 @@
           "conference": "UAC",
           "firstPlaceVotes": 0,
           "points": 71
+        }
+      ]
+    },
+    {
+      "poll": "Coaches Poll",
+      "isFinal": null,
+      "ranks": [
+        {
+          "rank": 1,
+          "teamId": 194,
+          "school": "Ohio State",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 50,
+          "points": 1801
+        },
+        {
+          "rank": 2,
+          "teamId": 61,
+          "school": "Georgia",
+          "conference": "SEC",
+          "firstPlaceVotes": 7,
+          "points": 1672
+        },
+        {
+          "rank": 3,
+          "teamId": 251,
+          "school": "Texas",
+          "conference": "SEC",
+          "firstPlaceVotes": 1,
+          "points": 1600
+        },
+        {
+          "rank": 4,
+          "teamId": 87,
+          "school": "Notre Dame",
+          "conference": "FBS Independents",
+          "firstPlaceVotes": 4,
+          "points": 1558
+        },
+        {
+          "rank": 5,
+          "teamId": 84,
+          "school": "Indiana",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 11,
+          "points": 1537
+        },
+        {
+          "rank": 6,
+          "teamId": 2483,
+          "school": "Oregon",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 1,
+          "points": 1524
+        },
+        {
+          "rank": 7,
+          "teamId": 2390,
+          "school": "Miami",
+          "conference": "ACC",
+          "firstPlaceVotes": 0,
+          "points": 1477
+        },
+        {
+          "rank": 8,
+          "teamId": 99,
+          "school": "LSU",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 1279
+        },
+        {
+          "rank": 9,
+          "teamId": 245,
+          "school": "Texas A&M",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 1204
+        },
+        {
+          "rank": 10,
+          "teamId": 201,
+          "school": "Oklahoma",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 1184
+        },
+        {
+          "rank": 11,
+          "teamId": 145,
+          "school": "Ole Miss",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 1141
+        },
+        {
+          "rank": 12,
+          "teamId": 333,
+          "school": "Alabama",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 1059
+        },
+        {
+          "rank": 13,
+          "teamId": 2641,
+          "school": "Texas Tech",
+          "conference": "Big 12",
+          "firstPlaceVotes": 0,
+          "points": 955
+        },
+        {
+          "rank": 14,
+          "teamId": 30,
+          "school": "USC",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 0,
+          "points": 919
+        },
+        {
+          "rank": 15,
+          "teamId": 252,
+          "school": "BYU",
+          "conference": "Big 12",
+          "firstPlaceVotes": 0,
+          "points": 838
+        },
+        {
+          "rank": 16,
+          "teamId": 213,
+          "school": "Penn State",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 0,
+          "points": 612
+        },
+        {
+          "rank": 17,
+          "teamId": 2567,
+          "school": "SMU",
+          "conference": "ACC",
+          "firstPlaceVotes": 0,
+          "points": 517
+        },
+        {
+          "rank": 18,
+          "teamId": 2633,
+          "school": "Tennessee",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 513
+        },
+        {
+          "rank": 19,
+          "teamId": 264,
+          "school": "Washington",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 0,
+          "points": 432
+        },
+        {
+          "rank": 20,
+          "teamId": 254,
+          "school": "Utah",
+          "conference": "Big 12",
+          "firstPlaceVotes": 0,
+          "points": 415
+        },
+        {
+          "rank": 21,
+          "teamId": 2294,
+          "school": "Iowa",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 0,
+          "points": 411
+        },
+        {
+          "rank": 22,
+          "teamId": 248,
+          "school": "Houston",
+          "conference": "Big 12",
+          "firstPlaceVotes": 0,
+          "points": 236
+        },
+        {
+          "rank": 23,
+          "teamId": 142,
+          "school": "Missouri",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 231
+        },
+        {
+          "rank": 24,
+          "teamId": 130,
+          "school": "Michigan",
+          "conference": "Big Ten",
+          "firstPlaceVotes": 0,
+          "points": 164
+        },
+        {
+          "rank": 25,
+          "teamId": 57,
+          "school": "Florida",
+          "conference": "SEC",
+          "firstPlaceVotes": 0,
+          "points": 157
+        },
+        {
+          "rank": 25,
+          "teamId": 258,
+          "school": "Virginia",
+          "conference": "ACC",
+          "firstPlaceVotes": 0,
+          "points": 157
         }
       ]
     },
